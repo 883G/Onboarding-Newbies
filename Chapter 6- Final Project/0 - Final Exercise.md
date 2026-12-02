@@ -42,7 +42,7 @@ Show the **data flow clearly**:
 Emphasize **technology choices and architectural reasoning**, not the story itself.
 ---
 ### ⏳ Timeline
-Total Duration: 2 Weeks + 1 Day Presentation
+Total Duration: 1 Week + 1 Day Presentation
 
 #### **Week 1: Planning & Design**
   - Identify minimal business context that justifies each technology in the stack.  
@@ -51,13 +51,6 @@ Total Duration: 2 Weeks + 1 Day Presentation
   - Decide **Storage layout, partitioning, file formats**, and lifecycle policies.  
   - Define **Spark job structure**, transformations, dependencies, and failure handling.  
   - Draft Airflow DAGs: scheduling, dependencies, retries, and monitoring.  
-
-#### **Week 2: Execution & Refinement**
-  - Finalize pipeline architecture diagrams.  
-  - Model **Trino tables and queries** with optimizations for partitioning, joins, and aggregations.  
-  - Implement the core of the pipeline: simulate workflow orchestration, scaling, and failure scenarios.  
-  - Document pros/cons of each design decision within the stack.  
-  - Prepare **team-focused discussion points** emphasizing design choices and trade-offs.  
 
 #### ** Last Day: Presentation**
 - Create a presentation that includes the **complete pipeline architecture** to present to the team. 
@@ -81,7 +74,6 @@ Utilize the resources listed below and master the skill of searching the interne
 
 > **Tip:** Focus on **design, trade-offs, and pipeline operation** 
 
-> **Note⚠️**: Another resource **you must use** is `Trino-Compose` and `AIRFLOW-COMPOSE`, ask your mentor about it.
 ---
 
 ## 🧩 Required Deliverables & Action Items
