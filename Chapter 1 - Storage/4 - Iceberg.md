@@ -17,11 +17,12 @@ Estimated Duration: 2 Days
 ### 📚 Resources
 Use the resources listed below and practice searching the internet for questions not answered by the provided documentation.
 - [Apache Iceberg Official Docs](https://iceberg.apache.org/docs/latest/#documentation)
-- [Apache Iceberg Definitive Guide](http://103.203.175.90:81/fdScript/RootOfEBooks/E%20Book%20collection%20-%202024%20-%20F/CSE%20%20IT%20AIDS%20ML/Apache%20Iceberg%20(2024).pdf)
+- [Apache Iceberg Definitive Guide](https://www.dremio.com/wp-content/uploads/2023/02/apache-iceberg-TDG_ER1.pdf)
 - [Meap Book - Apache Iceberg](./asstes/Architecting_an_Apache_Iceberg_Lakehouse_v3_MEAP.pdf)
 
 ### Guide Questions❓
 Please use these questions as a guide for your research, dive in, and deepen your understanding of all concepts.
+
 1. What is Apache Iceberg? 
    Explain the problems it solves compared to Hive tables (schema evolution, partitioning, consistency, performance).
 
@@ -30,9 +31,7 @@ Please use these questions as a guide for your research, dive in, and deepen you
    Explain metadata files, manifest files, data files, and snapshots and how they relate to each other.
 
 
-3. What is an Iceberg catalog, and what is its role? 
-   Explain what a catalog manages (table namespace, metadata pointers, commits), why it’s required, and how it differs from a metastore. 
-   Mention common catalog implementations.
+3. What is an Iceberg catalog, and what is its role? Explain what a catalog manages (table namespace, metadata pointers, commits), why it’s required, mention common catalog implementations, and explain how it differs from the Hive Metastore implementation. Describe how catalogs and formats enable multiple compute engines to work on the same data.
 
 
 4. How does Iceberg handle concurrent reads and writes? 

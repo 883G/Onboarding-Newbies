@@ -20,7 +20,7 @@ Today’s session dives deeper into column‑oriented databases with a focus on 
 
 ### ⏳ Timeline
 Estimated Duration: 3 Days
-- Day 1: Learn the concepts of wide column DB and HBASE spesficly; spend the day.
+- Day 1: Learn the concepts of wide column DB and HBase specifically; spend the day.
 - Day 2-3: Get deep into HBASE spesficly
     - Have a Q&A session at the third day and in between sessions each day
 
@@ -81,5 +81,5 @@ Go over your answers with your mentor and clarify any uncertainties. Relate HBas
 - Prepare questions for the next mentor Q&A session.
 
 ## Recommended Resources
-- [Official HBase Reference Guide](https://hbase.apache.org/book.html) – the definitive documentation.
+- [Official HBase Reference Guide](https://hbase.apache.org/docs/) – the definitive documentation.
 - *Hadoop: The Definitive Guide* (O'Reilly) – chapters on HBase.

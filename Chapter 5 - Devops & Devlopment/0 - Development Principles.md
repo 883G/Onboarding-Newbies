@@ -53,7 +53,7 @@ Use the resources below and practice researching additional information online.
 Why does simple and intuitive software scale well?  
    Why do overly complex systems tend to fail over time?
 
-4. What are the most common **paradigms / programming** (ex. Object Orianted) styles, what are the differences and when should each be used
+4. What are the most common **programming** styles/paradigms (ex: Object-Oriented), what are the differences, and when should each be used?
 
 5. What is **Test Driven Development (TDD)**?  
    Explain the development cycle and how it improves code reliability.
@@ -73,9 +73,8 @@ What is **squshing**? Why is it common practice to squash commits before the fin
 Find how can you **apply specific fixes** from one branch to another without merging the entire history?
 What is the process for **safely undoing** a merged PR using git revert?
 
-3. Explain the difference between **CLI (Command Line Interface)** and
-   **UI (User Interface)** applications.  
-   What are the benefits of each?
+3. Explain the difference between **CLI (Command Line Interface)** and **GUI (Graphical User Interface)** applications.  
+What are the benefits of each?
 
 4. What is the difference between a **compiler** and an **interpreter**?  
    Provide examples of languages that use each approach.
@@ -83,6 +82,8 @@ What is the process for **safely undoing** a merged PR using git revert?
 5. What is **event-driven programming**?  
    Explain how it differs from procedural execution and where it is commonly used.
 
+
+> ⚠️ **Recommended exercise**  Please organzie your time and consider trying this git exercise [https://learngitbranching.js.org/](https://learngitbranching.js.org/)
 ---
 
 # Python & API Foundations
@@ -92,6 +93,8 @@ What is the process for **safely undoing** a merged PR using git revert?
 1. What is **Python**, and what are its main characteristics compared to other
    programming languages (for example c#)?  
    Discuss readability, ecosystem, and runtime behavior.
+compare python uniuqe data type like Tuple vs. List.
+
 
 2. What is a **REST API**?  
    Explain the core concepts such as resources, HTTP methods, and stateless communication.
@@ -104,13 +107,10 @@ What is the process for **safely undoing** a merged PR using git revert?
    - What Python 3.14 introduces regarding optionally disabling the GIL and why this is significant  
    - Common strategies to work around its limitations (e.g., multiprocessing)
 
-   **Bonus:** Compare **FastAPI** and **Flask**.
-   What are the architectural differences and when would you use each framework?
+4. What is a linter? read and explain about Ruff.
 
-4. What are e2e testings? What are **tests** in software development, and why are they important?  
-   Explain unit tests, integration tests, and the role of automated testing.
-
-5. What are **mocks**, and why are they used in testing?  
+5. What are e2e testings? What are **tests** in software development, and why are they important?  
+   Explain unit tests, integration tests, and the role of automated testing. What are **mocks**, and why are they used in testing?  
    Compare **pytest** with other Python testing frameworks and explain its advantages.
 
 ---
